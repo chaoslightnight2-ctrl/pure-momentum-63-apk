@@ -1,14 +1,18 @@
 {
-  "last_order_count": 48,
-  "last_rebalance_at_utc": "2026-12-03T16:56:01.283266+00:00",
-  "last_rebalance_date": "2026-12-02",
-  "last_rebalance_reason": "partial_defense_entry",
+  "last_order_count": 57,
+  "last_rebalance_at_utc": "2026-12-17T19:23:42.248341+00:00",
+  "last_rebalance_date": "2026-12-16",
+  "last_rebalance_reason": "partial_defense_exit",
   "last_selected_symbols": [
     "AMD",
-    "BIL",
+    "ARQQ",
     "CVNA",
+    "IONQ",
     "MSTR",
     "PLTR",
+    "QBTS",
+    "QUBT",
+    "RGTI",
     "SMCI",
     "TECL",
     "TSLA"
