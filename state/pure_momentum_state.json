@@ -1,10 +1,11 @@
 {
-  "last_order_count": 57,
-  "last_rebalance_at_utc": "2026-12-17T19:23:42.248341+00:00",
-  "last_rebalance_date": "2026-12-16",
-  "last_rebalance_reason": "partial_defense_exit",
+  "last_order_count": 63,
+  "last_rebalance_at_utc": "2026-12-18T19:19:56.336301+00:00",
+  "last_rebalance_date": "2026-12-17",
+  "last_rebalance_reason": "phase_sleeve_due",
   "last_selected_symbols": [
     "AMD",
+    "APP",
     "ARQQ",
     "CVNA",
     "IONQ",
@@ -14,24 +15,25 @@
     "QUBT",
     "RGTI",
     "SMCI",
-    "TECL",
-    "TSLA"
+    "TECL"
   ],
   "phase_sleeves": {
     "phase0_core": {
-      "breadth20": 0.6865671641791045,
-      "last_rebalance_date": "2026-10-29",
+      "breadth20": 0.4626865671641791,
+      "last_rebalance_date": "2026-12-17",
       "selected_symbols": [
-        "TSLA",
-        "CVNA"
+        "APP",
+        "CVNA",
+        "PLTR"
       ],
       "selection_mode": "normal_lb63_top7_mom5_pos_above20ma",
-      "spy20": 0.0070288815113142,
-      "spy_dd63": -0.012488982233771151,
+      "spy20": 0.004567895782131126,
+      "spy_dd63": -0.07694876091406155,
       "target_gross_override": null,
       "target_weights": {
-        "CVNA": 0.5,
-        "TSLA": 0.5
+        "APP": 0.3333333333333333,
+        "CVNA": 0.3333333333333333,
+        "PLTR": 0.3333333333333333
       }
     },
     "phase1_diversifier": {
